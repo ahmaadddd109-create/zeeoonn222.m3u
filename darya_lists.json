@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "auto_update": true,
+  "lists": [
+    {
+      "id": 1,
+      "name": "داريا 1",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://foxbleu.org:8789/get.php?username=ludovic&password=8333&type=m3u_plus"
+    },
+    {
+      "id": 2,
+      "name": "داريا 2",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://a.norzro.cfd:80/get.php?username=8667593288&password=2505245402&type=m3u_plus"
+    },
+    {
+      "id": 3,
+      "name": "داريا 3",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://pyyxhon.xyz:80/get.php?username=Hajhaj2024&password=jcq30mm4&type=m3u_plus"
+    },
+    {
+      "id": 4,
+      "name": "داريا 4",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://kingtv.net:80/get.php?username=Abdell@h123&password=9cf4z6ZRmTxtlV7&type=m3u_plus"
+    }
+  ]
+}
