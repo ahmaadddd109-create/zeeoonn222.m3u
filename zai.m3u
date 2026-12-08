@@ -1,96 +1,96 @@
 #EXTM3U
 
-# ===== عراق ماكس برو =====
+# ===== DARIA PLUS =====
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 1 - 4K
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 1 - 4K
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=23&si=2
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 1 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 1 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=23&si=1
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 1 - SD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 1 - SD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=23&si=0
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 2 - 4K
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 2 - 4K
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=0&si=2
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 2 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 2 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=0&si=1
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 2 - SD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 2 - SD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=0&si=0
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 3 - 4K
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 3 - 4K
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=1&si=2
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 3 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 3 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=1&si=1
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 3 - SD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 3 - SD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=1&si=0
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 4 - 4K
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 4 - 4K
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=2&si=1
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 4 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 4 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=2&si=0
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 5 - 4K
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 5 - 4K
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=3&si=1
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 5 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 5 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=3&si=0
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 6 - 4K
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 6 - 4K
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=4&si=1
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 6 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 6 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=4&si=0
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 7 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 7 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=5&si=0
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 8 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 8 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=6&si=0
 
-#EXTINF:-1 group-title="عراق ماكس برو",عراق ماكس 9 - HD
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 9 - HD
 https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=0
 
 
-# ===== عراق ماكس للنت الضعيف =====
+# ===== DARIA PLUS - WEAK INTERNET =====
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 1 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 1 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein1/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 1 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 1 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein1/480.m3u8
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 2 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 2 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein2/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 2 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 2 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein2/480.m3u8
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 3 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 3 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein3/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 3 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 3 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein3/480.m3u8
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 4 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 4 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein4/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 4 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 4 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein4/480.m3u8
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 5 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 5 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein5/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 5 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 5 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein5/480.m3u8
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 6 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 6 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein6/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 6 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 6 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein6/480.m3u8
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 7 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 7 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein7/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 7 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 7 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein7/480.m3u8
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 8 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 8 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein8/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 8 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 8 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein8/480.m3u8
 
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 9 - 1080P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 9 - 1080P
 https://iraqmaxpro1.cc.cd/iraq/bein9/1080.m3u8
-#EXTINF:-1 group-title="عراق ماكس للنت الضعيف",عراق ماكس 9 - 480P
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 9 - 480P
 https://iraqmaxpro1.cc.cd/iraq/bein9/480.m3u8
