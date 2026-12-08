@@ -29,6 +29,13 @@
       "type": "m3u",
       "enabled": true,
       "url": "http://kingtv.net:80/get.php?username=Abdell@h123&password=9cf4z6ZRmTxtlV7&type=m3u_plus"
+    },
+    {
+      "id": 5,
+      "name": "داريا 5",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://km-in.org/get.php?username=2668540210&password=6162688614&type=m3u_plus&output=ts"
     }
   ]
 }
