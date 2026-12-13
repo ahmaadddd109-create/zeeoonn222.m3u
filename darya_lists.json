@@ -36,6 +36,139 @@
       "type": "m3u",
       "enabled": true,
       "url": "http://km-in.org/get.php?username=2668540210&password=6162688614&type=m3u_plus&output=ts"
+    },
+    {
+      "id": 6,
+      "name": "داريا 6",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://falcon-sa.xyz:80/get.php?username=2232112327&password=997B99D9&type=m3u_plus"
+    },
+    {
+      "id": 7,
+      "name": "داريا 7",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://electro-nat.com:80/get.php?username=7d376c6768f2&password=3919a0ad12&type=m3u"
+    },
+    {
+      "id": 8,
+      "name": "داريا 8",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://mhav1.com:2095/get.php?username=m0106716m&password=AH2024sh&type=m3u_plus"
+    },
+    {
+      "id": 9,
+      "name": "داريا 9",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://s.showplustv.pro:80/get.php?username=Hazembadran6&password=1582356&type=m3u_plus"
+    },
+    {
+      "id": 10,
+      "name": "داريا 10",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://sa.xurvani.cfd:80/get.php?username=40737595&password=65790382&type=m3u_plus"
+    },
+    {
+      "id": 11,
+      "name": "داريا 11",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://jokerip.com:80/get.php?username=f0:70:4f:2f:49:04&password=VnBMVYSTQH&type=m3u"
+    },
+    {
+      "id": 12,
+      "name": "داريا 12",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://magicott4u.space:2052/get.php?username=e3mBWjY2&password=t7haQQ9&type=m3u_plus"
+    },
+    {
+      "id": 13,
+      "name": "داريا 13",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://oscartvland.tv:80/get.php?username=eslam01000041422&password=01000041422eslam&type=m3u_plus"
+    },
+    {
+      "id": 14,
+      "name": "داريا 14",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://8k.lol:80/get.php?username=21063429456524&password=28501790747750&type=m3u_plus"
+    },
+    {
+      "id": 15,
+      "name": "داريا 15",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://abc123.ovh:7355/get.php?username=PR4009852784551&password=9495509345414&type=m3u_plus"
+    },
+    {
+      "id": 16,
+      "name": "داريا 16",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://activefrance.net:80/get.php?username=178967716501549&password=CUL55YR1FL69&type=m3u"
+    },
+    {
+      "id": 17,
+      "name": "داريا 17",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://81309-facial.tx-4kott.com:80/get.php?username=ru5jci2x2k&password=7wayz6w53q&type=m3u"
+    },
+    {
+      "id": 18,
+      "name": "داريا 18",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://sansatplus.net:88/get.php?username=02020567602649&password=02020567602649&type=m3u"
+    },
+    {
+      "id": 19,
+      "name": "داريا 19",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://amigo8k.org:80/get.php?username=55fca8be2&password=826b01ab8&type=m3u"
+    },
+    {
+      "id": 20,
+      "name": "داريا 20",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://redfoxx.me:80/get.php?username=d0:d0:03:4e:d0:6f&password=07gf15a5d&type=m3u_plus"
+    },
+    {
+      "id": 21,
+      "name": "داريا 21",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://yesuhj.mvten.net:80/get.php?username=0923222517&password=457312556&type=m3u_plus"
+    },
+    {
+      "id": 22,
+      "name": "داريا 22",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://cross01.tvct.net:80/get.php?username=f0:70:4f:cb:bf:17&password=SVMJN2UCOB&type=m3u"
+    },
+    {
+      "id": 23,
+      "name": "داريا 23",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://asmr4k.pro:8080/get.php?username=3146007635&password=5780662145&type=m3u"
+    },
+    {
+      "id": 24,
+      "name": "داريا 24",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://cf.cdn-88.me:80/get.php?username=202540337be&password=1f90243758&type=m3u"
     }
   ]
 }
