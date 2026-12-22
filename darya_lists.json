@@ -120,6 +120,13 @@
       "type": "m3u",
       "enabled": true,
       "url": "http://cross01.tvct.net:80/get.php?username=f0:70:4f:cb:bf:17&password=SVMJN2UCOB&type=m3u"
+    },
+    {
+      "id": 18,
+      "name": "داريا 18",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://super8k6227.shop:80/get.php?username=2974228635&password=3615666813&type=m3u_plus&output=ts"
     }
   ]
 }
