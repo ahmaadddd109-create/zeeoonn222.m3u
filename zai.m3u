@@ -1,142 +1,101 @@
 #EXTM3U x-tvg-url=""
 #EXT-X-SESSION-DATA:DATA-ID="com.iraqmaxpro.host",VALUE="https://iraqmaxpro.optikl.ink/index.php"
-
-#EXTINF:-1 tvg-id="gn_gn_a68bf39e711d_s0" tvg-name="داريا بلص 1 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 1 - 480 SD
+#EXTINF:-1 tvg-id="gn_gn_a68bf39e711d_s0" tvg-name="داريا بلص 1 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 1 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_a68bf39e711d&c=9&s=0
-
-#EXTINF:-1 tvg-id="gn_gn_a68bf39e711d_s1" tvg-name="داريا بلص 1 - 720 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 1 - 720 HD
+#EXTINF:-1 tvg-id="gn_gn_a68bf39e711d_s1" tvg-name="داريا بلص 1 - 720 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 1 - 720 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_a68bf39e711d&c=9&s=1
-
-#EXTINF:-1 tvg-id="gn_gn_a68bf39e711d_s2" tvg-name="داريا بلص 1 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 1 - 1080 FHD
+#EXTINF:-1 tvg-id="gn_gn_a68bf39e711d_s2" tvg-name="داريا بلص 1 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 1 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_a68bf39e711d&c=9&s=2
-
-#EXTINF:-1 tvg-id="gn_gn_75dde6c84c85_s0" tvg-name="داريا بلص 2 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS2_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 2 - 480 SD
+#EXTINF:-1 tvg-id="gn_gn_75dde6c84c85_s0" tvg-name="داريا بلص 2 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS2_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 2 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_75dde6c84c85&c=9&s=0
-
-#EXTINF:-1 tvg-id="gn_gn_75dde6c84c85_s1" tvg-name="داريا بلص 2 - 720 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS2_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 2 - 720 HD
+#EXTINF:-1 tvg-id="gn_gn_75dde6c84c85_s1" tvg-name="داريا بلص 2 - 720 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS2_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 2 - 720 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_75dde6c84c85&c=9&s=1
-
-#EXTINF:-1 tvg-id="gn_gn_75dde6c84c85_s2" tvg-name="داريا بلص 2 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS2_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 2 - 1080 FHD
+#EXTINF:-1 tvg-id="gn_gn_75dde6c84c85_s2" tvg-name="داريا بلص 2 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS2_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 2 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_75dde6c84c85&c=9&s=2
-
-#EXTINF:-1 tvg-id="gn_gn_2f73b4f73e52_s0" tvg-name="داريا بلص 3 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 3 - 480 SD
+#EXTINF:-1 tvg-id="gn_gn_2f73b4f73e52_s0" tvg-name="داريا بلص 3 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 3 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_2f73b4f73e52&c=9&s=0
-
-#EXTINF:-1 tvg-id="gn_gn_2f73b4f73e52_s1" tvg-name="داريا بلص 3 - 720 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 3 - 720 HD
+#EXTINF:-1 tvg-id="gn_gn_2f73b4f73e52_s1" tvg-name="داريا بلص 3 - 720 HD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 3 - 720 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_2f73b4f73e52&c=9&s=1
-
-#EXTINF:-1 tvg-id="gn_gn_2f73b4f73e52_s2" tvg-name="داريا بلص 3 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 3 - 1080 FHD
+#EXTINF:-1 tvg-id="gn_gn_2f73b4f73e52_s2" tvg-name="داريا بلص 3 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 3 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_2f73b4f73e52&c=9&s=2
-
-#EXTINF:-1 tvg-id="gn_gn_9a8253199f3a_s0" tvg-name="داريا بلص 4 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 4 - 480 SD
+#EXTINF:-1 tvg-id="gn_gn_9a8253199f3a_s0" tvg-name="داريا بلص 4 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 4 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_9a8253199f3a&c=9&s=0
-
-#EXTINF:-1 tvg-id="gn_gn_9a8253199f3a_s1" tvg-name="داريا بلص 4 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 4 - 1080 FHD
+#EXTINF:-1 tvg-id="gn_gn_9a8253199f3a_s1" tvg-name="داريا بلص 4 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 4 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_9a8253199f3a&c=9&s=1
-
-#EXTINF:-1 tvg-id="gn_gn_71540274ad2e_s0" tvg-name="داريا بلص 5 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS5_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 5 - 480 SD
+#EXTINF:-1 tvg-id="gn_gn_71540274ad2e_s0" tvg-name="داريا بلص 5 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS5_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 5 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_71540274ad2e&c=9&s=0
-
-#EXTINF:-1 tvg-id="gn_gn_71540274ad2e_s1" tvg-name="داريا بلص 5 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS5_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 5 - 1080 FHD
+#EXTINF:-1 tvg-id="gn_gn_71540274ad2e_s1" tvg-name="داريا بلص 5 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS5_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 5 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_71540274ad2e&c=9&s=1
-
-#EXTINF:-1 tvg-id="gn_gn_21daea65310c_s0" tvg-name="داريا بلص 6 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS6_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 6 - 480 SD
+#EXTINF:-1 tvg-id="gn_gn_21daea65310c_s0" tvg-name="داريا بلص 6 - 480 SD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS6_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 6 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_21daea65310c&c=9&s=0
-
-#EXTINF:-1 tvg-id="gn_gn_21daea65310c_s1" tvg-name="داريا بلص 6 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS6_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 6 - 1080 FHD
+#EXTINF:-1 tvg-id="gn_gn_21daea65310c_s1" tvg-name="داريا بلص 6 - 1080 FHD" tvg-logo="https://assets.bein.com/mena/sites/4/2021/02/beIN_SPORTS6_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 6 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_21daea65310c&c=9&s=1
-
-#EXTINF:-1 tvg-id="gn_gn_cd1a524b3b69" tvg-name="داريا بلص 7" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS7_DIGITAL_Mono.png" group-title="داريا بلص برو",داريا بلص 7
+#EXTINF:-1 tvg-id="gn_gn_cd1a524b3b69" tvg-name="داريا بلص 7" tvg-logo="https://assets.bein.com/mena/sites/4/2015/06/beIN_SPORTS7_DIGITAL_Mono.png" group-title="داريا بلص",داريا بلص 7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_cd1a524b3b69&c=9&s=0
-
-#EXTINF:-1 tvg-id="gn_gn_10bbf1eb734a" tvg-name="داريا بلص 8" tvg-logo="https://assets.bein.com/mena/sites/4/2023/09/logos-_beINSPORTS8.png" group-title="داريا بلص برو",داريا بلص 8
+#EXTINF:-1 tvg-id="gn_gn_10bbf1eb734a" tvg-name="داريا بلص 8" tvg-logo="https://assets.bein.com/mena/sites/4/2023/09/logos-_beINSPORTS8.png" group-title="داريا بلص",داريا بلص 8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_10bbf1eb734a&c=9&s=0
-
-#EXTINF:-1 tvg-id="gn_gn_03c42eb3bba0" tvg-name="داريا بلص 9" tvg-logo="https://assets.bein.com/mena/sites/4/2023/09/logos-_beINSPORTS9.png" group-title="داريا بلص برو",داريا بلص 9
+#EXTINF:-1 tvg-id="gn_gn_03c42eb3bba0" tvg-name="داريا بلص 9" tvg-logo="https://assets.bein.com/mena/sites/4/2023/09/logos-_beINSPORTS9.png" group-title="داريا بلص",داريا بلص 9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_03c42eb3bba0&c=9&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_985d709fdd1ab07f9f51c32558b49a50_s0" tvg-name="داريا بلص 1 - سيرفر 1 (رئيسي)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_985d709fdd1ab07f9f51c32558b49a50.png?v=1793745993" group-title="داريا بلص للنت الضعيف",داريا بلص 1 - سيرفر 1 (رئيسي)
+#EXTINF:-1 tvg-id="gn_gn_88a5c0b944da_s0" tvg-name="داريا بلص 1 - 480 SD" tvg-logo="https://up6.cc/2025/05/174640309104961.png" group-title="داريا بلص للنت الضعيف",داريا بلص 1 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_985d709fdd1ab07f9f51c32558b49a50&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_985d709fdd1ab07f9f51c32558b49a50_s1" tvg-name="داريا بلص 1 - سيرفر 2 (HD)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_985d709fdd1ab07f9f51c32558b49a50.png?v=1793745993" group-title="داريا بلص للنت الضعيف",داريا بلص 1 - سيرفر 2 (HD)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_88a5c0b944da&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_88a5c0b944da_s1" tvg-name="داريا بلص 1 - 1080 FHD" tvg-logo="https://up6.cc/2025/05/174640309104961.png" group-title="داريا بلص للنت الضعيف",داريا بلص 1 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_985d709fdd1ab07f9f51c32558b49a50&c=alwan&s=1
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_985d709fdd1ab07f9f51c32558b49a50_s2" tvg-name="داريا بلص 1 - سيرفر 3 (4K)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_985d709fdd1ab07f9f51c32558b49a50.png?v=1793745993" group-title="داريا بلص للنت الضعيف",داريا بلص 1 - سيرفر 3 (4K)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_88a5c0b944da&c=138&s=1
+#EXTINF:-1 tvg-id="gn_gn_e89a3b1cf72c_s0" tvg-name="داريا بلص 2 - 480 SD" tvg-logo="https://up6.cc/2025/05/174640311747621.png" group-title="داريا بلص للنت الضعيف",داريا بلص 2 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_985d709fdd1ab07f9f51c32558b49a50&c=alwan&s=2
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_ef7d778167c988ca75470ce5db8427b0_s0" tvg-name="داريا بلص 2 - سيرفر 1 (رئيسي)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_ef7d778167c988ca75470ce5db8427b0.png?v=1793746180" group-title="داريا بلص للنت الضعيف",داريا بلص 2 - سيرفر 1 (رئيسي)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_e89a3b1cf72c&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_e89a3b1cf72c_s1" tvg-name="داريا بلص 2 - 1080 FHD" tvg-logo="https://up6.cc/2025/05/174640311747621.png" group-title="داريا بلص للنت الضعيف",داريا بلص 2 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_ef7d778167c988ca75470ce5db8427b0&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_ef7d778167c988ca75470ce5db8427b0_s1" tvg-name="داريا بلص 2 - سيرفر 2 (HD)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_ef7d778167c988ca75470ce5db8427b0.png?v=1793746180" group-title="داريا بلص للنت الضعيف",داريا بلص 2 - سيرفر 2 (HD)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_e89a3b1cf72c&c=138&s=1
+#EXTINF:-1 tvg-id="gn_gn_464e4aad52e0_s0" tvg-name="داريا بلص 3 - 480 SD" tvg-logo="https://up6.cc/2025/05/174640314461031.png" group-title="داريا بلص للنت الضعيف",داريا بلص 3 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_ef7d778167c988ca75470ce5db8427b0&c=alwan&s=1
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_ef7d778167c988ca75470ce5db8427b0_s2" tvg-name="داريا بلص 2 - سيرفر 3 (4K)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_ef7d778167c988ca75470ce5db8427b0.png?v=1793746180" group-title="داريا بلص للنت الضعيف",داريا بلص 2 - سيرفر 3 (4K)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_464e4aad52e0&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_464e4aad52e0_s1" tvg-name="داريا بلص 3 - 1080 FHD" tvg-logo="https://up6.cc/2025/05/174640314461031.png" group-title="داريا بلص للنت الضعيف",داريا بلص 3 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_ef7d778167c988ca75470ce5db8427b0&c=alwan&s=2
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_ef7d778167c988ca75470ce5db8427b0_s3" tvg-name="داريا بلص 2 - سيرفر 4 (HD)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_ef7d778167c988ca75470ce5db8427b0.png?v=1793746180" group-title="داريا بلص للنت الضعيف",داريا بلص 2 - سيرفر 4 (HD)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_464e4aad52e0&c=138&s=1
+#EXTINF:-1 tvg-id="gn_gn_ad6ca89ea70a_s0" tvg-name="داريا بلص 4 - 480 SD" tvg-logo="https://up6.cc/2025/05/174640316876931.png" group-title="داريا بلص للنت الضعيف",داريا بلص 4 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_ef7d778167c988ca75470ce5db8427b0&c=alwan&s=3
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb_s0" tvg-name="داريا بلص 3 - سيرفر 1 (رئيسي)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb.png?v=1793746238" group-title="داريا بلص للنت الضعيف",داريا بلص 3 - سيرفر 1 (رئيسي)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_ad6ca89ea70a&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_ad6ca89ea70a_s1" tvg-name="داريا بلص 4 - 1080 FHD" tvg-logo="https://up6.cc/2025/05/174640316876931.png" group-title="داريا بلص للنت الضعيف",داريا بلص 4 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb_s1" tvg-name="داريا بلص 3 - سيرفر 2 (HD)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb.png?v=1793746238" group-title="داريا بلص للنت الضعيف",داريا بلص 3 - سيرفر 2 (HD)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_ad6ca89ea70a&c=138&s=1
+#EXTINF:-1 tvg-id="gn_gn_221feed6550c_s0" tvg-name="داريا بلص 5 - 480 SD" tvg-logo="https://up6.cc/2025/05/174640318756891.png" group-title="داريا بلص للنت الضعيف",داريا بلص 5 - 480 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb&c=alwan&s=1
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb_s2" tvg-name="داريا بلص 3 - سيرفر 3 (4K)" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb.png?v=1793746238" group-title="داريا بلص للنت الضعيف",داريا بلص 3 - سيرفر 3 (4K)
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_221feed6550c&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_221feed6550c_s1" tvg-name="داريا بلص 5 - 1080 FHD" tvg-logo="https://up6.cc/2025/05/174640318756891.png" group-title="داريا بلص للنت الضعيف",داريا بلص 5 - 1080 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_7b6fb9cf2640af7bbd8601b32e455ffb&c=alwan&s=2
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_5eef9db481b3fbdeea149cde5d57f2d3" tvg-name="داريا بلص 4" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_5eef9db481b3fbdeea149cde5d57f2d3.png?v=1793746300" group-title="داريا بلص للنت الضعيف",داريا بلص 4
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_221feed6550c&c=138&s=1
+#EXTINF:-1 tvg-id="gn_gn_1a517ccf605b" tvg-name="داريا بلص 6" tvg-logo="https://up6.cc/2025/05/174640320453981.png" group-title="داريا بلص للنت الضعيف",داريا بلص 6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_5eef9db481b3fbdeea149cde5d57f2d3&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_b1b5e8abc911830387f5d508d74e04a6" tvg-name="داريا بلص 5" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_b1b5e8abc911830387f5d508d74e04a6.png?v=1793746375" group-title="داريا بلص للنت الضعيف",داريا بلص 5
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_1a517ccf605b&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_bb2988f78228" tvg-name="داريا بلص 7" tvg-logo="https://up6.cc/2025/05/174640320453981.png" group-title="داريا بلص للنت الضعيف",داريا بلص 7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_b1b5e8abc911830387f5d508d74e04a6&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_422094ee009638e65e671fc509ebd93d" tvg-name="داريا بلص 6" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_422094ee009638e65e671fc509ebd93d.png?v=1793746497" group-title="داريا بلص للنت الضعيف",داريا بلص 6
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_bb2988f78228&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_19f4313381c3" tvg-name="داريا بلص 8" tvg-logo="https://up6.cc/2025/05/174640320453981.png" group-title="داريا بلص للنت الضعيف",داريا بلص 8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_422094ee009638e65e671fc509ebd93d&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_d34db3a50e972154d6a434967590e6ef" tvg-name="داريا بلص 7" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_d34db3a50e972154d6a434967590e6ef.png?v=1793746581" group-title="داريا بلص للنت الضعيف",داريا بلص 7
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_19f4313381c3&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_3c67dff2e6d5" tvg-name="داريا بلص 9" tvg-logo="https://up6.cc/2025/05/174640320453981.png" group-title="داريا بلص للنت الضعيف",داريا بلص 9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_d34db3a50e972154d6a434967590e6ef&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_2e54ad7eafec0cbb5941eb00584287a8" tvg-name="داريا بلص 8" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_2e54ad7eafec0cbb5941eb00584287a8.png?v=1793746660" group-title="داريا بلص للنت الضعيف",داريا بلص 8
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_3c67dff2e6d5&c=138&s=0
+#EXTINF:-1 tvg-id="gn_gn_baff665400a7" tvg-name="داريا بلص 10" tvg-logo="https://up6.cc/2025/05/174640320453981.png" group-title="داريا بلص للنت الضعيف",داريا بلص 10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_2e54ad7eafec0cbb5941eb00584287a8&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_e038053974b209d668902a60346b4e6f" tvg-name="داريا بلص 9" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_e038053974b209d668902a60346b4e6f.png?v=1793746723" group-title="داريا بلص للنت الضعيف",داريا بلص 9
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_e038053974b209d668902a60346b4e6f&c=alwan&s=0
-
-#EXTINF:-1 tvg-id="dr_live_tv_panel_5dcdaef7f316e8ffb9a5fc4c21f9e988" tvg-name="داريا بلص 10" tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_panel_5dcdaef7f316e8ffb9a5fc4c21f9e988.png?v=1793746786" group-title="داريا بلص للنت الضعيف",داريا بلص 10
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://iraqmaxpro.optikl.ink/index.php?action=play&server=dr&id=live_tv_panel_5dcdaef7f316e8ffb9a5fc4c21f9e988&c=alwan&s=0
+https://iraqmaxpro.optikl.ink/index.php?action=play&server=gn&id=gn_baff665400a7&c=138&s=0
